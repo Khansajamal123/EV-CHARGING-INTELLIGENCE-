@@ -27,9 +27,10 @@ The project turns raw charging records into insights on demand, energy, revenue,
 ## Dashboard
 
 ### Overview
-![Overview](images/dashboard-1.png)
+![Overview](<img width="1280" height="1461" alt="website-1-overview" src="https://github.com/user-attachments/assets/5b26fddc-59ac-4356-bfb8-1ed8abec0bbc" />
+)
 
-### Energy and duration
+
 ![Energy and duration](images/dashboard-2.png)
 
 ### Station performance
