@@ -24,7 +24,35 @@ The project turns raw charging records into insights on demand, energy, revenue,
 | Rejected rows | 1,362 (3.84%) |
 | Peak demand | 17:00 to 22:00 |
 
+##WebPage
+## Overview
+![Overview](html_page_images/website-1-overview.png)
+
+
+## Pipeline
+![Pipeline](html_page_images/website-2-pipeline.png)
+
+
+
+## Data Model
+![Data Model](html_page_images/website-3-data-model.png)
+
+## ETL And QQuality
+![ETL And QQuality](html_page_images/website-4-etl-and-quality.png)
+
 ## Dashboard
+![Dashboard](html_page_images/website-5-dashboards.png)
+
+## Olap Explorer
+![Olap Explorer](html_page_images/website-5-dashboards.png)
+
+## SQL Queries
+![SQL Queries](html_page_images/website-7-sql.png)
+
+## Team Task Distribution
+![Task Distribution](html_page_images/website-8-team.png)
+
+
 
 ### Overview
 ![Overview](images/dashboard-1.png)
