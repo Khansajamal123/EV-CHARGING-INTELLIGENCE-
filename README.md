@@ -27,20 +27,12 @@ The project turns raw charging records into insights on demand, energy, revenue,
 ## Dashboard
 
 ### Overview
-![Overview](<img width="1280" height="1461" alt="website-1-overview" src="https://github.com/user-attachments/assets/5b26fddc-59ac-4356-bfb8-1ed8abec0bbc" />
-)
-
-
-![Energy and duration](images/dashboard-2.png)
 
 ### Station performance
-![Station performance](images/dashboard-3.png)
 
 ### Charger availability
-![Charger availability](images/dashboard-4.png)
 
 ### Data quality
-![Data quality](images/dashboard-5.png)
 
 ## Data model
 
